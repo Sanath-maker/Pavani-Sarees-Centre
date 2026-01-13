@@ -1,0 +1,118 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+
+
+/* Header */
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 15px 50px; background: #ff4081; color: #fff;
+}
+header .logo { font-size: 22px; font-weight: bold; }
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin: 0 15px; }
+.nav-links a { color: white; text-decoration: none; font-weight: bold; }
+.nav-links a.active { border-bottom: 2px solid white; }
+.cart-btn a {
+  background: #fff; color: #ff4081; padding: 6px 12px; border-radius: 5px; text-decoration: none;
+}
+img {
+  width: 150px;      
+  height: 150px;   
+  border-radius: 50%; 
+  object-fit: cover;  
+}
+/* Hero */
+.hero {
+  text-align: center; padding: 80px 20px;
+  background: linear-gradient(to right, #ff80ab, #ff4081); color: white;
+}
+.hero h1 { font-size: 42px; margin-bottom: 15px; }
+.shop-btn {
+  background: white; color: #ff4081; padding: 12px 25px; border: none;
+  border-radius: 8px; font-size: 16px; cursor: pointer; margin-top: 20px;
+}
+
+/* Products */
+.products { padding: 50px; text-align: center; }
+.product-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;
+}
+.product-card {
+  border: 1px solid #ddd; padding: 15px; border-radius: 8px; background: white; transition: 0.3s;
+}
+.product-card:hover { transform: scale(1.05); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.product-card img { width: 100%; border-radius: 8px; }
+.product-card button {
+  background: #ff4081; color: white; padding: 8px 12px; border: none;
+  margin-top: 10px; border-radius: 5px; cursor: pointer;
+}
+
+/* About & Contact */
+.about, .contact, .checkout { padding: 50px; text-align: center; background: #f8f8f8; }
+.profile {
+  text-align: center; /* Center the image and text */
+  margin: 20px;       /* Optional spacing */
+}
+
+.profile img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; /* Makes the image circular */
+  object-fit: cover;  /* Ensures image covers the circle without stretching */
+  display: block;
+  margin: 0 auto;     /* Centers the image */
+}
+
+.profile .name {
+  margin-top: 10px;    /* Space between image and name */
+  font-size: 18px;     /* Adjust name size */
+  font-weight: bold;   /* Make the name bold */
+  color: #333;         /* Optional: text color */
+}
+
+
+/* Cart Page */
+.cart-page { padding: 50px; text-align: center; }
+.cart-item {
+  display: flex; justify-content: space-between; margin: 10px auto; padding: 10px;
+  max-width: 500px; border: 1px solid #ddd; border-radius: 5px;
+}
+.cart-item button {
+  background: red; color: white; border: none; padding: 5px 10px;
+  border-radius: 3px; cursor: pointer;
+}
+#clear-cart, #checkout-btn {
+  margin: 10px; padding: 10px 20px; background: #ff4081; color: white;
+  border: none; border-radius: 5px; cursor: pointer;
+}
+
+/* Checkout */
+.checkout form { max-width: 400px; margin: auto; text-align: left; }
+.checkout label { display: block; margin-top: 10px; }
+.checkout input, .checkout textarea, .checkout select {
+  width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ddd; border-radius: 5px;
+}
+.checkout button {
+  margin-top: 15px; padding: 10px 20px; background: #ff4081; color: white;
+  border: none; border-radius: 5px; cursor: pointer;
+}
+
+/* Footer */
+footer { background: #ff4081; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+/* Cart badge */
+.cart-btn {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+}

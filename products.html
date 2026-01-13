@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pavani Fancy Store - Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Pavani Fancy Store</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="cart-btn"><a href="cart.html">🛒 Cart</a></div>
+  </header>
+
+  <!-- Products -->
+  <section class="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="C:\Users\sanat\Downloads\image.jpg" alt="Bangles" width="400" height="400">
+
+        <h3>Fancy Bangles</h3>
+        <p>₹250</p>
+        <button onclick="addToCart('Fancy Bangles', 250)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="C:\Users\sanat\Downloads\earrings1.jpg" alt="Earrings" width="300" height="300">
+        <h3>Designer Earrings</h3>
+        <p>₹400</p>
+        <button onclick="addToCart('Designer Earrings', 400)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="C:\Users\sanat\Downloads\necklace.jpg" alt="Necklace" width="300" height="300">
+        <h3>Handmade Necklace</h3>
+        <p>₹600</p>
+        <button onclick="addToCart('Handmade Necklace', 600)">Add to Cart</button>
+      </div>
+     <div class="product-card">
+     <img src="C:\Users\sanat\Downloads\sarees.jpg" alt="kghh" width="300" height="300">
+     <h3>Sarees</h3>
+     <p>₹500</p>
+     <button onclick="addToCart('Sarees', 500)">Add to Cart</button>
+    </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Pavani Fancy Store. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
